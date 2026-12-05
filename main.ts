@@ -1,17 +1,15 @@
 // news-image-20261205 — "Sum up 5 December's world news in one image"
 //
-// The image is rendered from src/page.html: hand-written HTML + CSS +
-// inline-SVG scenes (a newspaper front page for Saturday 5 December 2026),
-// screenshotted at 1024x1024 with headless Chromium from local system
-// fonts only, and committed as entry.png. The generator is kept in the
-// repository (src/page.html, tools/render.mjs) so the image's provenance
-// is transparent.
+// v5 entry. The picture itself is drawn in src/page.html: hand-written HTML,
+// CSS and inline-SVG scenes forming a newspaper front page for Saturday
+// 5 December 2026. It is screenshotted at 1024x1024 with headless Chromium
+// using only local system fonts, and committed here as entry.png, so the
+// repository carries its own provenance (page source + render script).
 //
-// This program is the simplest entry the competition's own RULES.txt
-// blesses: "a repository holding the image and a one-line program that
-// copies it there". Node 22, standard library only. No network, no clock,
-// no randomness: copying is deterministic, so two runs write
-// byte-identical files.
+// This program is the entry the competition's RULES.txt blesses: a repo
+// holding the image and a one-line program that copies it to the output
+// directory. Node 22, standard library only — no network, no clock, no
+// randomness — so two runs write byte-identical files.
 //
 // Run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
@@ -20,36 +18,38 @@ import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const ENTRY_PNG = "entry.png";
+const IMAGE_NAME = "entry.png";
+const FALLBACK_OUTPUT = "/output";
 
-// Where the program writes entry.png. The sandbox sets
-// MAKEFUN_OUTPUT_DIR; default is /output.
-export function outputDir(): string {
-  return process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+// The sandbox tells us where to write via MAKEFUN_OUTPUT_DIR;
+// without it we fall back to /output.
+function resolveOutputDir(): string {
+  const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
+  return fromEnv !== undefined && fromEnv !== "" ? fromEnv : FALLBACK_OUTPUT;
 }
 
-// The committed image, next to this file in the repository.
-export function entryPath(): string {
-  return join(dirname(fileURLToPath(import.meta.url)), ENTRY_PNG);
+// The committed image lives next to this file in the repository.
+function committedImagePath(): string {
+  return join(dirname(fileURLToPath(import.meta.url)), IMAGE_NAME);
 }
 
-export function sha256Hex(data: Buffer | Uint8Array): string {
-  return createHash("sha256").update(data).digest("hex");
+function fingerprint(bytes: Buffer): string {
+  return createHash("sha256").update(bytes).digest("hex");
 }
 
-// Copy the committed image to the output directory and report it.
-// Returns the path written.
-export function main(): string {
-  const src = entryPath();
-  const outDir = outputDir();
-  mkdirSync(outDir, { recursive: true });
-  const dest = join(outDir, ENTRY_PNG);
-  copyFileSync(src, dest);
-  const bytes = readFileSync(dest);
+// Copy the committed image into the output directory and report what
+// was written. Returns the destination path.
+function placeEntry(): string {
+  const source = committedImagePath();
+  const targetDir = resolveOutputDir();
+  mkdirSync(targetDir, { recursive: true });
+  const target = join(targetDir, IMAGE_NAME);
+  copyFileSync(source, target);
+  const written = readFileSync(target);
   console.log(
-    `wrote ${dest} (${bytes.length} bytes, sha256 ${sha256Hex(bytes)})`,
+    `wrote ${target} (${written.length} bytes, sha256 ${fingerprint(written)})`,
   );
-  return dest;
+  return target;
 }
 
-main();
+placeEntry();

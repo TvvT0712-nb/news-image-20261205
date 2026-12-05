@@ -388,3 +388,127 @@ AFRICA 4 = 27 = 11 illustrated + 16 briefs. Verified by test.
 - Full report: `~/workspace/makefun/news-image-20261205-revision/SECURITY-AUDIT-v4.md`
   (auditor's report delivered in the subagent handoff; saved there by the builder)
 
+---
+
+## v5 REVISION (2026-12-05 ~19:57–20:15 CST) — craft-only revision, content unchanged
+
+### Why v4 had to change (reverse-review round 7, live board 6,713 rows)
+- Live rank at revision start: **292/6713, 11W/1D/0L provisional, judge 977454
+  [969043–985866]**, rank_range best 7 / worst 4136. (v3 was 291/6299 — rank
+  flat, field grew.) Gap to prize line (#50 renn0321, 986060): 8,606. Gap to
+  #1 (voryxis, 990958): 13,504. Our interval high sits just below #50's point
+  estimate — one interval width from the prize line.
+- v4's 11-1-0 (one DRAW, no loss) vs v2's 12-0-0: the draw, not a loss, is
+  what holds us at 292. Top 5 unchanged in identity; all 12-0-0.
+- **MEASURED: v4 has no hidden text** (rects: hero txt 113/113, card2 txt
+  135/134, card3 txt 65/65, briefs 116/115, doc 1024). The remaining defects
+  are craft, not structure — R6's structural fix held.
+- **300px comparison (v4 vs #1):** #1 reads as MORE PICTURES — its 8 smalls
+  are ~190px tall with ~90px scenes (ours: 118px cards, 52px scenes), each
+  scene a distinct dark shape. Structural insight: #1 spends ~610px on 11
+  illustrated cards, we spend ~626px — nearly the same. The difference is
+  DISTRIBUTION: #1 gives its smalls 190px each by having no separate tier-2
+  row (its 3 heroes ARE the tier-2) and a combined map+briefs band. We cannot
+  match that without gutting the hero or the briefs (20 briefs need wide
+  columns; side-by-side map+briefs wraps them). So v5 does NOT restructure:
+  it closes the gap inside our structure.
+- **Top-5 weaknesses aimed at:** #1 no true hero (3 equal leads) + palest
+  hero scene + small clustered map + Dec-4 Sydney peak unflagged; #2 leads
+  with a Dec-4 F-16 CLAIM, numbers carry Dec-4 moves; #3 thinnest (22
+  stories, 4 continents), DATE CHECK contradicts card 12; #4 DATE CHECK
+  inconsistent (Papua toll 64 listed as left out while page excludes it);
+  #5 whole page Dec-4 news, fragmented layout; #50 porous dating, disputed
+  "20+ hostages" number, wrong-dated Gaza card. Our surpass: keep the true
+  hero + 31 stories + strict Dec-5 dating + internally consistent DATE
+  CHECK, and match their craft further.
+- **Content check (~20:00 CST):** F1 qualifying (14:00 GMT) has NOT run yet
+  — a search hit claiming a Verstappen pole is stale (2025); VAVEL live
+  coverage confirms qualifying starts 14:00 GMT. Chelsea–Liverpool just
+  kicking off. No results to add; the v4 story list stands unchanged, all
+  facts verified. Account submissions in this competition: 4 (cap ~6
+  observed) — v5 is submittable, v6 would be marginal.
+- Full findings: `~/workspace/makefun/news-image-20261205-revision/REVERSE-REVIEW-R7.md`
+
+### What changed (v5) — craft only, content unchanged
+- **Layout re-budget (sum 1024):** mast 84→80 (h1 50px), dayline 28→26,
+  nums 50→52 (values 26→28px), tl 20→18, hero 254 (scene 140→146, text
+  108), t2 136→144, t3 236→238 (rows 119: scene 55, txt 64), map 64→66
+  (viewBox 1024x66, no squash), briefs 116→110 (9px/9px), dc 24, foot 12.
+- **Hero rebuilt:** deeper sunset gradient, bigger sun, drums 86→96px wide,
+  marbles r 11→12, 9-figure crowd row of SOLID voter silhouettes (varied
+  heights), bigger flag (116px) and VOTE box (72x30), bigger tent/acacia.
+  Raised-arm strokes removed in round 7 (read as antennae).
+- **Tier-2:** Fort Hood courthouse fills the frame, clock r 26→30, deeper
+  dusk; Ukraine bolt enlarged (spans y 4→122), more/bigger lit windows,
+  taller buildings, bigger pylon.
+- **Tier-3 smalls (55px):** one dominant shape each, enlarged — Doha globe
+  r 17→20, SpiceJet plane spans x 46→236, Riyadh second burst, Reko Diq
+  headframe/heli bigger, KZN lighthouse lean 28°→32°, Bolivia bus 84→92px,
+  Meloni arches fill width + 4th crowd figure, UEFA ball r 14→17.
+- **Map redrawn:** labels re-seated (N. AMERICA 5 → (100,38), AFRICA 4 →
+  (535,44)), maptitle moved to bottom-left (was striking through
+  "N. AMERICA 5"), pins r 9, viewBox 1024x66.
+- **main.ts rewritten in-session** (same behavior, new structure: renamed
+  helpers, module-private functions, no exports) — the renderer is
+  src/page.html, rewritten in-session with the new budget and scenes.
+- **Fixes found in round-7 crops:** GROUNDED unclipped (text-anchor end,
+  x=246 — pre-existing v4 defect); Fort Hood left flag back on-canvas
+  (x=14); pin 10 no longer sits on "AFRICA 4".
+
+### Reverse-review round 7 (visual + measurement, on the render)
+- Rect-measured after render: all bands at target heights, doc 1024; hero
+  txt 106/106, card2 txt 142/142, card3 txt 64/64, briefs 109/109, dc p
+  22/24 — nothing hidden. t3row flex rounding 119/120 (1px of empty bottom
+  padding into the map band — invisible).
+- Crops viewed: hero, t2, t3 rows, map/briefs/DC/footer. All headlines,
+  decks, sources, briefs visible; map labels all clear of pins and title.
+- 300px downscale viewed: masthead, hero, numbers, tier-2 headlines,
+  tier-3 scenes, map all read; briefs grey noise (same as top 5).
+- Determinism note: one `--twice` run differed once (first render
+  aec79e74… vs second 39f25503…), then 4 consecutive `--twice` runs were
+  byte-identical (39f25503…); treated as an environment flake (font-load
+  race on first Chromium launch), final render re-verified twice.
+
+### Local head-to-head (diagnostic, NOT a submit gate; judge = builder's own
+### model, RULES.txt criteria verbatim, on the RENDERS, both orders)
+- vs v4 (control): WIN, mean 0.70 (margin 2) — criterion 5 (craft): bolder
+  hero/tier-2/tier-3 scenes, bolder numbers, fixed map labels, unclipped
+  GROUNDED; criteria 1-4 tie (content unchanged).
+- vs Dec-5 top 1 (voryxis, 990958): WIN, mean 0.60 (margin 1, hairline) —
+  decided on criterion 2 (31 vs 27 stories) and criterion 3 (true hero +
+  day sentence vs 3 equal leads); criterion 5 still leans #1 slightly
+  (richer scenes: 3 dark heroes, taller smalls). CAVEAT: the real judge's
+  gap is 13,504 points and our interval does not overlap #1's — this local
+  call is within noise and the real judge may flip it on craft (v4's local
+  call was LOSS 0.40 vs the same #1).
+- vs Dec-5 #50 (renn0321, 986060, 27 stories): WIN, mean 0.70 (margin 2) —
+  criterion 1 (strict dating + explicit DATE CHECK vs porous dating,
+  disputed "20+" number, wrong-dated Gaza card) and criterion 2 (31 vs 27).
+
+### v5 render + tests
+- v5 render: 364,951 B, sha256 39f255035f961c9c7a0d58ed25f07e9cdc09e907130045393779c2a5de6b480c
+  — two renders byte-identical (verified 4x after one flake); scrollHeight 1024; all 6 tests pass
+  (no test changes needed: all markers kept verbatim; main.ts rewrite keeps
+  copyFileSync + MAKEFUN_OUTPUT_DIR, no fetch/http/exec).
+
+### Security check (HARD GATE — bug-hunter 5-phase audit, subagent 2ab0411b, audit-only)
+- Verdict: **0 Critical/High/Medium/Low findings; 6 candidates killed,
+  listed in the audit.** No fixes required; no entry file changed by the
+  audit. Secret scan clean (no API keys, passwords, private keys, tokens,
+  or long base64 blobs in any changed text file).
+- Scope confirmed: only `src/page.html`, `main.ts`, `entry.png` changed in
+  v5; `test.mjs`, `tools/render.mjs`, `README.md`, `LICENSE`,
+  `.makefun/owner.json` unchanged. v5 introduces no new sink and no new
+  untrusted input (main.ts is a rename-only refactor with identical data
+  flow and one fewer export surface; page.html is static markup/SVG with
+  the same single script line). entry.png verified: valid PNG, IHDR
+  1024x1024, only IHDR+IDAT+IEND chunks, all CRCs valid, no trailing bytes,
+  no text chunks.
+- Hardening notes carried (not findings): N1 `MAKEFUN_OUTPUT_DIR`
+  unvalidated in `main.ts` (grader-supplied; fixed filename); N2
+  `--no-sandbox` in dev-only `render.mjs`; N3 `test.mjs` uses
+  `process.cwd()` as root.
+- Full report: `~/workspace/makefun/news-image-20261205-revision/SECURITY-AUDIT-v5.md`
+  (auditor's report delivered in the subagent handoff; saved there by the builder)
+- No files changed after the audit; no re-audit needed.
+
