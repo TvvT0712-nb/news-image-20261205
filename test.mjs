@@ -35,21 +35,20 @@ const MARKERS = [
   "Gambia votes by",
   "marble",
   "Ukraine",
-  "lights go out",
+  "missiles hit Kyiv and Kaniv dam",
   "firing squad",
   "Fort Hood",
   // numbers strip (6 numerals, superscript-linked to cards 1-6)
   "1.15M",
   "65 YRS",
-  "28th",
+  "148",
   "6,750",
   "6 DAYS",
   "3RD NIGHT",
   // hero + tier-2
   "Gambians vote by marble as Barrow seeks a third term",
   "Firing squad waits at Fort Hood",
-  "Ukraine",
-  "lights go out for a day",
+  "Missiles hit Kyiv and Kaniv dam, killing four",
   // tier-3 smalls
   "Doha Forum opens: 6,750 delegates, 126 nations",
   "SpiceJet grounds its flights for six days",
@@ -60,10 +59,10 @@ const MARKERS = [
   "diesel strike enters day six",
   "Meloni opens Atreju at the Circus Maximus",
   "Eight ties decide seven World Cup places",
-  // briefs 12-31
+  // briefs 12-38
   "Coromoto pilgrimage draws",
   "Sydney cools to the high 20s",
-  "Chelsea host Liverpool",
+  "Chelsea beat Liverpool 3",
   "SpaceX targets a Falcon 9 NROL-132",
   "NBA Cup quarterfinals",
   "Title Saturday",
@@ -71,44 +70,52 @@ const MARKERS = [
   "Somalia",
   "president flies to the Doha Forum",
   "Mercosur summit opens in Montevideo",
-  "WBBL final tonight",
+  "Sixers win the WBBL final",
   "Tokyo Grand Slam opens",
   "Modi and Shah lead",
   "Jamaica face Canada",
   "Orlando Pirates host RS Berkane",
-  "Greek PM Mitsotakis opens his Gulf tour",
+  "Greek PM Mitsotakis opens Gulf tour",
   "Deep M6.4 quake south of Fiji",
-  "Abu Dhabi F1 qualifying",
+  "Verstappen takes Abu Dhabi pole",
   "Thailand marks National Day",
   "Hanukkah",
   "second night",
   "Narang takes charge as IOA chief",
+  "Bitcoin crashes below $42,000",
+  "Storms flood 12 tent camps in Gaza",
+  "30+ killed, 1,000+ homes burnt",
+  "Indian tanker hit off Fujairah",
+  "Rare winter downpour hits Korea",
+  "M6.1 quake strikes the East Pacific Rise",
+  "Lavrov rules out Ukraine ever joining NATO",
   // date check + footer
   "DATE CHECK",
   "Papua 62 (4 Dec)",
   "F-16 Hormuz crash (4 Dec)",
   "King Charles AI principles (4 Dec)",
-  "Mauritania boat (1",
+  "Fujian tunnel fire 26 (4 Dec)",
+  "Tunisia boat 23 (4 Dec)",
   "Scenes are editorial illustrations, not photographs",
-  // map region counts (must sum to 31: 4+11+4+5+3+4)
-  "AFRICA 4",
-  "ASIA 11",
+  // map region counts (must sum to 38: 5+15+4+6+3+5)
+  "AFRICA 5",
+  "ASIA 15",
   "EUROPE 4",
-  "N. AMERICA 5",
+  "N. AMERICA 6",
   "S. AMERICA 3",
-  "OCEANIA 4",
-  "31 STORIES",
+  "OCEANIA 5",
+  "38 STORIES",
 ];
 
 test("page contains every story marker", () => {
   for (const m of MARKERS) assert.ok(PAGE.includes(m), `missing marker: ${m}`);
 });
 
-test("region counts on the map sum to the story count (31)", () => {
+test("region counts on the map sum to the story count (38)", () => {
   const counts = [...PAGE.matchAll(/(AFRICA|ASIA|EUROPE|N\. AMERICA|S\. AMERICA|OCEANIA) (\d+)/g)]
     .map((m) => Number(m[2]));
   assert.equal(counts.length, 6);
-  assert.equal(counts.reduce((a, b) => a + b, 0), 31);
+  assert.equal(counts.reduce((a, b) => a + b, 0), 38);
 });
 
 test("entry.png is a valid whole PNG, 1024x1024, <= 1 MiB", () => {

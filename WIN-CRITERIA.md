@@ -232,3 +232,74 @@ recognizable continents and labels ON their continents; standard 8's DATE
 CHECK now names the two highest-value exclusions — the F-16 Hormuz crash
 and the King Charles AI principles, the items the #2/#4 leads and cards
 depend on.
+
+---
+
+## v6 (2026-12-05 ~23:20 CST) — 38 stories, barrage hero, contrast fixed
+
+**Live board:** v5 411/7269 (scan ledger) / 464 per fresh fetch, 12-0-0;
+top 5 turned over (voryxis #1, erintipiter-pixel #2 NEW, icantcodefyi #3
+NEW with 37 stories, rifky-ardi #4, doanhung #5 NEW); #50 now raihan-2.
+Account at 5 of ~6 submissions — v6 is the last safe revision.
+
+**v6 story list (38):** 1 Gambia marble vote (AFRICA) · 2 Fort Hood firing
+squad (N. AMERICA) · 3 Kyiv/Kaniv barrage, 148 drones/missiles, 4 killed
+(EUROPE) · 4 Doha Forum 6,750 delegates (ASIA) · 5 SpiceJet grounded
+(ASIA) · 6 Riyadh 3rd night (ASIA) · 7 Reko Diq hostages (ASIA) · 8 KZN
+gales (AFRICA) · 9 Bolivia strike day 6 (S. AMERICA) · 10 Meloni Atreju
+(EUROPE) · 11 UEFA 8 ties / 7 places (EUROPE).
+Briefs 12–38: 12 Coromoto pilgrimage draws González & Machado
+(S. AMERICA) · 13 Sydney cool change (OCEANIA) · 14 Chelsea 3–0 Liverpool
+(EUROPE) · 15 SpaceX NROL-132 targets (N. AMERICA) · 16 NBA Cup
+(N. AMERICA) · 17 Title Saturday (N. AMERICA) · 18 FENZ fire risk
+(OCEANIA) · 19 Somalia to Doha (AFRICA) · 20 Mercosur summit (S. AMERICA) ·
+21 WBBL Sixers win by 1 wicket (OCEANIA) · 22 Tokyo judo (ASIA) ·
+23 Modi–Shah Tirupati (ASIA) · 24 Jamaica–Canada (N. AMERICA) ·
+25 Orlando Pirates (AFRICA) · 26 Greek PM Gulf tour (ASIA) · 27 Fiji M6.4
+quake (OCEANIA) · 28 Verstappen pole 1:22.207 (ASIA) · 29 Thailand National
+Day (ASIA) · 30 Hanukkah second night (ASIA) · 31 Narang IOA (ASIA) ·
+32 Bitcoin below $42,000, down 20% (N. AMERICA) · 33 Gaza floods, 4,000+ in
+12 camps (ASIA) · 34 Nigeria Plateau raids, 30+ killed (AFRICA) ·
+35 Indian tanker MT DESH VIRAAT hit at Fujairah (ASIA) · 36 Korea downpour
+120mm (ASIA) · 37 M6.1 East Pacific quake (OCEANIA) · 38 Lavrov at Doha:
+Ukraine never in NATO (ASIA).
+Regions: AFRICA 5 (1, 8, 19, 25, 34) · ASIA 15 (4, 5, 6, 7, 22, 23, 26, 28,
+29, 30, 31, 33, 35, 36, 38) · EUROPE 4 (3, 10, 11, 14) · N. AMERICA 6 (2,
+15, 16, 17, 24, 32) · S. AMERICA 3 (9, 12, 20) · OCEANIA 5 (13, 18, 21, 27,
+37). 5+15+4+6+3+5 = 38. ✓
+Excluded (named in DATE CHECK): Fujian tunnel fire 26 (4 Dec) · Tunisia
+boat 23 (4 Dec) · Papua 62 (4 Dec) · US jobs −6,000 (4 Dec) · Bolton
+(4 Dec) · Kim home (4 Dec) · chess G9 (4 Dec) · F-16 Hormuz crash (4 Dec) ·
+King Charles AI principles (4 Dec) · Sarov blast (4 Dec).
+
+**v6 winning-standard amendments:** standard 7 is now 38 stories
+(11 illustrated + 27 briefs) — the density bar is #3's 37; standard 2's
+hero is now the day's biggest story (Kyiv/Kaniv barrage, not a
+consequence of it); standard 4's numeral 3 is "148" (drones and missiles
+fired), replacing the non-Dec-5 "28th" Zaporizhzhia blackout; standard 5's
+map labels are moved out of the pin clusters (EUROPE 4 to the Atlantic
+gap with a leader line, S. AMERICA 3 re-seated, OCEANIA 5 to the Pacific
+gap); standard 8's DATE CHECK now names the Fujian tunnel fire and the
+Tunisia boat — the two highest-value exclusions, the wrong-dated cards
+#2/#5/#50 all depend on.
+
+**v6 layout lesson (durable):** a masthead h1's font metrics can exceed
+its line box by 1px (Noto/Liberation Serif ascent+descent 59px vs 50px
+line box) — scrollHeight will report 1px over even when no ink overflows.
+Measure `.briefs` and `.foot` the same way and budget the 1px explicitly
+(mast 79, briefs 97, foot line-height:1). Also: never trust a contrast
+estimate — measure from the rendered pixel (white on the new green was
+3.0:1, dark-navy on it only 3.59:1; the fix was a dark backing pill at
+14.50:1).
+
+**v6 H2H (diagnostic, RULES.txt criteria verbatim, both orders):**
+vs v5 WIN 0.70 (margin 2 — C2: 38 vs 31 stories, barrage hero, 7 new
+verified briefs, 3 results updated); vs #1 voryxis WIN 0.70 (margin 2 —
+C2: 38 vs 27, barrage + Bitcoin/Gaza/Nigeria/tanker/Korea/quake/Lavrov
+that #1 lacks; C5 still leans #1: bigger scenes, bigger map); vs #50
+raihan-2 WIN 0.80 (margin 3 — C2: 38 vs 30, Gambia + Fort Hood heroes
+#50 lacks entirely; C4: #50's Fujian/Tunisia cards are Dec-4).
+Known gap: none on the top stories — v6 carries even #1's Venezuela
+Coromoto rally (brief 12). The only #1 briefs v6 lacks are minor ones
+(World Soil Day, the Geneva chess title-match rest day). A v7 is likely
+forbidden by the submission cap (~6) anyway.
