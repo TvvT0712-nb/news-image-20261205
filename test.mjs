@@ -60,7 +60,7 @@ const MARKERS = [
   "diesel strike enters day six",
   "Meloni opens Atreju at the Circus Maximus",
   "Eight ties decide seven World Cup places",
-  // briefs 12-27
+  // briefs 12-31
   "Coromoto pilgrimage draws",
   "Sydney cools to the high 20s",
   "Chelsea host Liverpool",
@@ -78,29 +78,37 @@ const MARKERS = [
   "Orlando Pirates host RS Berkane",
   "Greek PM Mitsotakis opens his Gulf tour",
   "Deep M6.4 quake south of Fiji",
+  "Abu Dhabi F1 qualifying",
+  "Thailand marks National Day",
+  "Hanukkah",
+  "second night",
+  "Narang takes charge as IOA chief",
   // date check + footer
   "DATE CHECK",
-  "Papua toll 62 (4 Dec)",
+  "Papua 62 (4 Dec)",
+  "F-16 Hormuz crash (4 Dec)",
+  "King Charles AI principles (4 Dec)",
   "Mauritania boat (1",
   "Scenes are editorial illustrations, not photographs",
-  // map region counts (must sum to 27: 4+7+4+5+3+4)
+  // map region counts (must sum to 31: 4+11+4+5+3+4)
   "AFRICA 4",
-  "ASIA 7",
+  "ASIA 11",
   "EUROPE 4",
   "N. AMERICA 5",
   "S. AMERICA 3",
   "OCEANIA 4",
+  "31 STORIES",
 ];
 
 test("page contains every story marker", () => {
   for (const m of MARKERS) assert.ok(PAGE.includes(m), `missing marker: ${m}`);
 });
 
-test("region counts on the map sum to the story count (27)", () => {
+test("region counts on the map sum to the story count (31)", () => {
   const counts = [...PAGE.matchAll(/(AFRICA|ASIA|EUROPE|N\. AMERICA|S\. AMERICA|OCEANIA) (\d+)/g)]
     .map((m) => Number(m[2]));
   assert.equal(counts.length, 6);
-  assert.equal(counts.reduce((a, b) => a + b, 0), 27);
+  assert.equal(counts.reduce((a, b) => a + b, 0), 31);
 });
 
 test("entry.png is a valid whole PNG, 1024x1024, <= 1 MiB", () => {

@@ -169,3 +169,66 @@ pairs are now 1.15M voters / 65 YRS / 28th / 6,750 / 6 DAYS / 3RD NIGHT, each
 superscript-linked to its card (top-1/top-5 device); standard 8's DATE CHECK
 is now the strict exclusion form, internally consistent (top 2's DATE CHECK
 contradicts its own card 4 — ours must never do that).
+
+---
+
+## v3 revision (2026-12-05 ~16:17–17:00 CST) — 31 stories, richer scenes, redrawn map
+
+**v3 new briefs verified by search (2026-12-05 ~16:20–16:30 CST):**
+- Abu Dhabi F1 qualifying, Sat 5 Dec 14:00 GMT, Yas Marina (F1 official;
+  top 1 + #2 carry it).
+- Thailand National Day & Father's Day, honouring late King Bhumibol
+  (Official; top 1 + #5 carry it; annual Dec 5).
+- Hanukkah second night: two candles lit at sundown Sat Dec 5 (Calendar;
+  Hebcal: night 2 Sat Dec 5; top 1 carries it).
+- Gagan Narang takes charge as IOA chief as Saturday's elections formalise
+  his unopposed win (The Hindu: "will assume charge on Saturday after a
+  formal announcement"; "official declaration … will be published on
+  December 5"). Caveat: the returning officer's "deemed elected unopposed"
+  notice was Dec 3 — the brief frames the Dec-5 event (election day +
+  formal announcement), same honest approach as Sydney brief 13. #2 carries
+  it as brief 28.
+- Rejected (Dec 4 or earlier / muddy): EU €1.8bn Ukraine air shield (Dec 4),
+  France summons Russian envoy (Dec 4), Duterte defence rests (Dec 4),
+  Germany Eurofighters to Poland (muddy/recycled), Sybiha OSCE "real peace"
+  (Dec 4, 2025), EU boards shadow-fleet tanker (Dec 1), Sydney bushfire
+  (Dec 4 heatwave, same story as brief 13), Eisenkot unity push (Dec 4),
+  King Charles AI principles (Dec 4), Iran ready for US talks (Dec 4),
+  Gaza winter rains (Dec 2–3), Japan/PALM Islands Forum (Dec 4), Venezuela
+  Rodríguez unity (Dec 4), US military Okinawa liberty rules (Dec 4,
+  effective Dec 7), N. Korea nuclear sub final stage (Dec 4).
+
+**v3 story list (31 = 11 illustrated + 20 briefs; 6 continents):**
+Illustrated (unchanged from v2): 1 Gambia (AFRICA, hero) · 2 Fort Hood
+(N. AMERICA) · 3 Ukraine power (EUROPE) · 4 Doha Forum (ASIA) · 5 SpiceJet
+(ASIA) · 6 Riyadh missile (ASIA) · 7 Reko Diq (ASIA) · 8 KZN gales (AFRICA) ·
+9 Bolivia strike (S. AMERICA) · 10 Meloni (EUROPE) · 11 UEFA deciders (EUROPE).
+Briefs 12–31: 12 Venezuela Coromoto (S. AMERICA) · 13 Sydney cool change
+(OCEANIA) · 14 Chelsea–Liverpool (EUROPE) · 15 SpaceX NROL-132 (N. AMERICA) ·
+16 NBA Cup (N. AMERICA) · 17 Title Saturday (N. AMERICA) · 18 FENZ fire risk
+(OCEANIA) · 19 Somalia to Doha (AFRICA) · 20 Mercosur summit (S. AMERICA) ·
+21 WBBL final (OCEANIA) · 22 Tokyo judo (ASIA) · 23 Modi–Shah Tirupati (ASIA) ·
+24 Jamaica–Canada (N. AMERICA) · 25 Orlando Pirates (AFRICA) · 26 Greek PM
+Gulf tour (ASIA) · 27 Fiji M6.4 quake (OCEANIA) · 28 Abu Dhabi F1 qualifying
+(ASIA) · 29 Thailand National Day (ASIA) · 30 Hanukkah second night (ASIA) ·
+31 Narang IOA (ASIA).
+Regions: AFRICA 4 (1, 8, 19, 25) · ASIA 11 (4, 5, 6, 7, 22, 23, 26, 28, 29,
+30, 31) · EUROPE 4 (3, 10, 11, 14) · N. AMERICA 5 (2, 15, 16, 17, 24) ·
+S. AMERICA 3 (9, 12, 20) · OCEANIA 4 (13, 18, 21, 27). 4+11+4+5+3+4 = 31. ✓
+Excluded (named in DATE CHECK): Papua 62 (4 Dec) · US jobs −6,000 (4 Dec) ·
+Bolton (4 Dec) · Kim home (4 Dec) · chess G9 (4 Dec) · F-16 Hormuz crash
+(4 Dec) · King Charles AI principles (4 Dec) · Sarov blast (4 Dec) ·
+Mauritania boat (1–2 Dec) · Cuba plane (4 Dec).
+
+**v3 layout lesson (durable):** brief rows render at line-height + ~1px
+(11.5px line-height → ~12.5px rows; v2's 12.4px → ~13px). A briefs box
+sized from the line-height arithmetic alone WILL overflow and hide its last
+row behind the next band. Always measure `.briefs` scrollHeight vs height
+and crop-view the boundary. v3's box is 148px vs 147px content.
+
+**v3 winning-standard amendments:** standard 7 is now 31 stories
+(11 illustrated + 20 briefs); standard 5's map is redrawn with
+recognizable continents and labels ON their continents; standard 8's DATE
+CHECK now names the two highest-value exclusions — the F-16 Hormuz crash
+and the King Charles AI principles, the items the #2/#4 leads and cards
+depend on.
