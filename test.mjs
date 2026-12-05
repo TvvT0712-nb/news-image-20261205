@@ -32,59 +32,64 @@ function crc32(data) {
 const MARKERS = [
   // masthead + day sentence
   "SATURDAY 5 DECEMBER 2026",
-  "Papua counts",
-  "62 dead",
-  "Kyiv mourns under fresh missiles",
-  "Wall Street sinks on a jobs shock",
-  // numbers strip (6 numerals, 2 contrast pairs)
-  "62",
-  "6,000",
-  "+90K",
-  "5.5",
-  "3.5",
-  "6 MO",
-  "5 YRS",
-  "2.37%",
-  "1.79BN",
+  "Gambia votes by",
+  "marble",
+  "Ukraine",
+  "lights go out",
+  "firing squad",
+  "Fort Hood",
+  // numbers strip (6 numerals, superscript-linked to cards 1-6)
+  "1.15M",
+  "65 YRS",
+  "28th",
+  "6,750",
+  "6 DAYS",
+  "3RD NIGHT",
   // hero + tier-2
-  "Papua unrest toll hits 62 dead as towns burn",
-  "Kyiv mourns its dead",
-  "US sheds 6,000 jobs in shock miss",
+  "Gambians vote by marble as Barrow seeks a third term",
+  "Firing squad waits at Fort Hood",
+  "Ukraine",
+  "lights go out for a day",
   // tier-3 smalls
-  "Tehran claims 3 more tankers hit mines",
-  "Kim home after first state visit in 44 years",
-  "draw; Sindarov 5.5",
-  "Bolton gets 6 months over classified diaries",
-  "Lula draws red line as Mercosur splits",
-  "home after 27 months in exile",
-  "Grenade wounds 3 soldiers in Lebanon protests",
-  "Myanmar airstrike kills 23 civilians",
+  "Doha Forum opens: 6,750 delegates, 126 nations",
+  "SpiceJet grounds its flights for six days",
+  "Riyadh hit for a third straight night",
+  "Gunmen seize foreigners at Reko Diq mine",
+  "Gales topple a lighthouse on the KZN coast",
+  "Bolivia",
+  "diesel strike enters day six",
+  "Meloni opens Atreju at the Circus Maximus",
+  "Eight ties decide seven World Cup places",
   // briefs 12-27
-  "Houthi strike on Saudi base kills Syrian navy chief",
-  "Gaza winter floods drown a boy, 5",
-  "EU pays Ukraine",
-  "Poland backs downing Russian missiles",
-  "Fake Macron",
-  "Serbia",
-  "Yoon",
-  "Duterte testifies",
-  "Thailand mall shooting",
-  "DRC rebels advance to 60 km from Uvira",
-  "Migrant boat sinks off Tunisia",
-  "Madagascar issues warrant",
-  "UAE quits the Sudan mediation quartet",
-  "Democrats retake the US House",
-  "Huang faces House intel panel",
-  "Fort Hood execution",
+  "Coromoto pilgrimage draws",
+  "Sydney cools to the high 20s",
+  "Chelsea host Liverpool",
+  "SpaceX targets a Falcon 9 NROL-132",
+  "NBA Cup quarterfinals",
+  "Title Saturday",
+  "FENZ warns of fire risk",
+  "Somalia",
+  "president flies to the Doha Forum",
+  "Mercosur summit opens in Montevideo",
+  "WBBL final tonight",
+  "Tokyo Grand Slam opens",
+  "Modi and Shah lead",
+  "Jamaica face Canada",
+  "Orlando Pirates host RS Berkane",
+  "Greek PM Mitsotakis opens his Gulf tour",
+  "Deep M6.4 quake south of Fiji",
   // date check + footer
   "DATE CHECK",
+  "Papua toll 62 (4 Dec)",
+  "Mauritania boat (1",
   "Scenes are editorial illustrations, not photographs",
-  // map region counts (must sum to 27: 6+6+4+7+4)
-  "EUROPE 6",
-  "ASIA-PACIFIC 6",
-  "AMERICAS 7",
-  "MIDDLE EAST 4",
+  // map region counts (must sum to 27: 4+7+4+5+3+4)
   "AFRICA 4",
+  "ASIA 7",
+  "EUROPE 4",
+  "N. AMERICA 5",
+  "S. AMERICA 3",
+  "OCEANIA 4",
 ];
 
 test("page contains every story marker", () => {
@@ -92,9 +97,9 @@ test("page contains every story marker", () => {
 });
 
 test("region counts on the map sum to the story count (27)", () => {
-  const counts = [...PAGE.matchAll(/(EUROPE|ASIA-PACIFIC|AMERICAS|MIDDLE EAST|AFRICA) (\d+)/g)]
+  const counts = [...PAGE.matchAll(/(AFRICA|ASIA|EUROPE|N\. AMERICA|S\. AMERICA|OCEANIA) (\d+)/g)]
     .map((m) => Number(m[2]));
-  assert.equal(counts.length, 5);
+  assert.equal(counts.length, 6);
   assert.equal(counts.reduce((a, b) => a + b, 0), 27);
 });
 

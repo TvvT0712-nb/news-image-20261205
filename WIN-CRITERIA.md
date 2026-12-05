@@ -90,3 +90,82 @@ Briefs 12–27: 12 Houthi/Syria officers (ME) · 13 Gaza floods (ME) · 14 EU �
 Regions: EUROPE 6 (2, 6, 14, 15, 16, 17) · ASIA-PACIFIC 6 (1, 5, 11, 18, 19, 20) ·
 MIDDLE EAST 4 (4, 10, 12, 13) · AMERICAS 7 (3, 7, 8, 9, 25, 26, 27) · AFRICA 4 (21–24).
 6+6+4+7+4 = 27. ✓
+
+---
+
+## v2 revision (2026-12-05 ~15:00–16:00 CST) — supersedes the story list above
+
+**Correction to the v1 facts:** the v1 "Dec-5 facts" were mostly Dec-4-dated.
+Papua 62 (police press conference Friday Dec 4), Kyiv Day of Mourning (Dec 2–3
+strikes), US jobs −6,000 (BLS, Friday Dec 4), Kim home (Dec 4), chess Game 9
+(Dec 4), Bolton sentenced (Dec 4), Sarov blast (Dec 4). v1's DATE CHECK admitted
+this. The live Dec-5 top 5 all name Papua 62 as "(4 Dec)" in "NOT 5 DECEMBER,
+SO LEFT OUT" — this dating exposure is the strongest explanation for v1's 1 loss
+(rank 187, 11-1). v2 rebuilds on a strictly Dec-5-dated list; the Dec-4 items
+leave the story list and are named in DATE CHECK as excluded.
+
+**v2 Dec-5 facts verified by search (2026-12-05 ~15:00–15:10 CST):**
+- Gambia election: polls Sat Dec 5 08:00–17:00 GMT, 1,146,474 voters, 7
+  candidates, Barrow (NPP) 3rd term, Darboe (UDP), Bensouda; results Sunday
+  night (Reuters). Marble voting is the Gambian system.
+- Fort Hood: execution 1 p.m. CT (1900 GMT), Nidal Hasan (13 killed, 2009);
+  Supreme Court cleared Fri Dec 4; first US military execution since 1961;
+  first military firing squad since 1945 (Reuters).
+- Ukraine: all-day power cuts in most regions; Kherson heat plant "almost
+  completely destroyed", 40,500 without heat (Gov. Prokudin); Zaporizhzhia
+  NPP external line out for the 28th time (Nov 25); Russia proposed a Dec 5
+  ceasefire (not agreed) (Reuters/ISW).
+- Doha Forum: Dec 5–6, 24th edition, "Redefining Global Trust", ~6,750
+  participants, 126 countries, Sheraton Grand Doha.
+- SpiceJet: suspends scheduled flights Dec 5–10 (announced Fri evening Dec 4);
+  charters continue, resume Dec 11.
+- Riyadh: coalition intercepted a ballistic missile towards Riyadh early
+  Saturday + a drone later; third consecutive night (Dec 3 cruise, Dec 4
+  cruise, Dec 5 ballistic + drone); civil defence alert then all-clear; no
+  casualties (Reuters Dec 5).
+- Reko Diq: militants attacked Barrick's Reko Diq copper-gold camp early
+  Saturday, hostages incl. foreigners (2 Australians confirmed; total
+  disputed — no hostage count stated); BLF claimed; rescue ongoing
+  (Reuters/CNN).
+- KZN gales: damage reported Dec 5 (Amanzimtoti lighthouse collapsed ~midday,
+  roofs off, trees down); SAWS level-4 warning until 9 p.m. Dec 4; winds
+  easing by midday Dec 5. Framed as Dec-5 damage.
+- Bolivia: indefinite transport strike began Mon Nov 30 over diesel 17.95 →
+  20.57 bolivianos/litre; Dec 5 = day 6; blockades in Santa Cruz/Potosí;
+  talks stalled; drivers' assembly Dec 7.
+- Meloni/Atreju: Dec 5 18:00 CET, Circo Massimo, Rome; Le Pen Dec 6,
+  Abascal Dec 12; festival Dec 4–13.
+- UEFA: second legs Sat Dec 5, 16 teams, 8 ties; 7 winners qualify directly
+  for Brazil 2027, 1 to the Feb 2027 playoff.
+- Sydney: 40°C peak + total fire bans were Fri Dec 4; cool change Sat Dec 5
+  drops the city to the high 20s. Framed as the Dec-5 cool change (top 1 and
+  top 5 run it as a Dec-5 40°C day; ours is the honest framing).
+- Briefs 14–27: top-1/top-5 consensus scheduled Dec-5 fixtures/summits/
+  matches, single-source each.
+
+**v2 story list (27 = 11 illustrated + 16 briefs; 6 continents):**
+Illustrated: 1 Gambia (AFRICA, hero) · 2 Fort Hood (N. AMERICA) · 3 Ukraine
+power (EUROPE) · 4 Doha Forum (ASIA) · 5 SpiceJet (ASIA) · 6 Riyadh missile
+(ASIA) · 7 Reko Diq (ASIA) · 8 KZN gales (AFRICA) · 9 Bolivia strike
+(S. AMERICA) · 10 Meloni (EUROPE) · 11 UEFA deciders (EUROPE).
+Briefs 12–27: 12 Venezuela Coromoto (S. AMERICA) · 13 Sydney cool change
+(OCEANIA) · 14 Chelsea–Liverpool (EUROPE) · 15 SpaceX NROL-132 (N. AMERICA) ·
+16 NBA Cup (N. AMERICA) · 17 Title Saturday (N. AMERICA) · 18 FENZ fire risk
+(OCEANIA) · 19 Somalia to Doha (AFRICA) · 20 Mercosur summit (S. AMERICA) ·
+21 WBBL final (OCEANIA) · 22 Tokyo judo (ASIA) · 23 Modi–Shah Tirupati (ASIA) ·
+24 Jamaica–Canada (N. AMERICA) · 25 Orlando Pirates (AFRICA) · 26 Greek PM
+Gulf tour (ASIA) · 27 Fiji M6.4 quake (OCEANIA).
+Regions: AFRICA 4 (1, 8, 19, 25) · ASIA 7 (4, 5, 6, 7, 22, 23, 26) ·
+EUROPE 4 (3, 10, 11, 14) · N. AMERICA 5 (2, 15, 16, 17, 24) ·
+S. AMERICA 3 (9, 12, 20) · OCEANIA 4 (13, 18, 21, 27). 4+7+4+5+3+4 = 27. ✓
+Excluded (named in DATE CHECK): Papua 62 (4 Dec) · US jobs −6,000 (4 Dec) ·
+Bolton 6 months (4 Dec) · Kim home (4 Dec) · chess Game 9 (4 Dec) · Kyiv
+mourns 13 (2–3 Dec) · Sarov blast (4 Dec) · Mauritania boat (1–2 Dec) ·
+Cuba leaflet plane (4 Dec).
+
+**v2 winning-standard amendments:** standard 1 (hero) and 5 (map) and 7
+(27 stories) stand, with "5 regions" → "6 continents"; standard 4's contrast
+pairs are now 1.15M voters / 65 YRS / 28th / 6,750 / 6 DAYS / 3RD NIGHT, each
+superscript-linked to its card (top-1/top-5 device); standard 8's DATE CHECK
+is now the strict exclusion form, internally consistent (top 2's DATE CHECK
+contradicts its own card 4 — ours must never do that).
