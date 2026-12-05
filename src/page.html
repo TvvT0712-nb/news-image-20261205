@@ -8,24 +8,24 @@
   .page { width:1024px; height:1024px; display:flex; flex-direction:column; background:#f6f2e8; }
   .serif { font-family:"Noto Serif","Liberation Serif","DejaVu Serif",serif; }
   .badge { display:inline-block; font-size:9px; font-weight:700; letter-spacing:.06em; color:#fff; padding:2px 5px; border-radius:2px; vertical-align:middle; }
-  .b-conf { background:#1e7a34; } .b-off { background:#0d2b45; } .b-claim { background:#b7791f; } .b-today { background:#6b3fa0; }
+  .b-conf { background:#1e7a34; } .b-off { background:#0d2b45; } .b-today { background:#6b3fa0; }
   .src { font-size:9px; letter-spacing:.08em; color:#6b6257; text-transform:uppercase; }
   .kick { font-size:10px; font-weight:700; letter-spacing:.09em; color:#b3271e; text-transform:uppercase; }
 
-  /* Masthead 80 — date hero stays monumental at 50px */
-  .mast { height:80px; background:#0d2b45; color:#fff; padding:6px 18px 5px; flex:none; }
+  /* Masthead 79 — date hero stays monumental at 50px (h1 font metrics need 79) */
+  .mast { height:79px; background:#0d2b45; color:#fff; padding:6px 18px 5px; flex:none; }
   .mast .top { display:flex; justify-content:space-between; align-items:baseline; }
   .mast .eyebrow { font-size:12px; letter-spacing:.28em; color:#9db4c8; font-weight:700; }
   .mast .meta { font-size:11px; letter-spacing:.14em; color:#9db4c8; font-weight:700; }
-  .mast h1 { font-family:"Noto Serif","Liberation Serif","DejaVu Serif",serif; font-size:50px; line-height:1.02; font-weight:900; color:#fff; letter-spacing:.01em; white-space:nowrap; }
+  .mast h1 { font-family:"Noto Serif","Liberation Serif","DejaVu Serif",serif; font-size:50px; line-height:1; font-weight:900; color:#fff; letter-spacing:.01em; white-space:nowrap; }
 
   /* Day sentence 26 */
   .dayline { height:26px; flex:none; display:flex; align-items:center; justify-content:center; border-bottom:1px solid #1a1a1a; }
   .dayline p { font-family:"Noto Serif","Liberation Serif","DejaVu Serif",serif; font-style:italic; font-size:16px; color:#1a1a1a; white-space:nowrap; }
   .dayline b { color:#b3271e; font-weight:700; }
 
-  /* Numbers 52 — values bolder at 28px */
-  .nums { height:52px; flex:none; display:flex; border-bottom:2px solid #1a1a1a; background:#fffdf6; }
+  /* Numbers 50 — values bolder at 28px */
+  .nums { height:50px; flex:none; display:flex; border-bottom:2px solid #1a1a1a; background:#fffdf6; }
   .nums .lab { width:118px; flex:none; display:flex; align-items:center; padding:0 10px; font-size:11px; font-weight:700; letter-spacing:.08em; line-height:1.25; color:#1a1a1a; border-right:1px solid #d8d2c2; }
   .num { flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center; border-right:1px solid #e4ddcb; padding:2px 4px; }
   .num:last-child { border-right:none; }
@@ -34,8 +34,8 @@
   .num .v sup { font-size:12px; color:#0d2b45; vertical-align:super; }
   .num .l { font-size:9px; font-weight:700; letter-spacing:.05em; color:#5c5c5c; text-transform:uppercase; margin-top:3px; text-align:center; line-height:1.15; }
 
-  /* Timeline 18 */
-  .tl { height:18px; flex:none; display:flex; align-items:center; justify-content:center; background:#efe8d3; border-bottom:1px solid #1a1a1a; font-size:9px; letter-spacing:.04em; font-weight:700; color:#3a3a3a; white-space:nowrap; }
+  /* Timeline 16 */
+  .tl { height:16px; flex:none; display:flex; align-items:center; justify-content:center; background:#efe8d3; border-bottom:1px solid #1a1a1a; font-size:9px; letter-spacing:.04em; font-weight:700; color:#3a3a3a; white-space:nowrap; }
   .tl span { color:#b3271e; }
 
   /* Hero 254 — stacked: scene 146 full-width + text 108. v5: deeper sunset,
@@ -67,42 +67,42 @@
   .card2 .foot { margin-top:auto; display:flex; justify-content:space-between; align-items:center; }
   .card2 .ctag { position:absolute; top:5px; left:5px; background:rgba(13,43,69,.92); color:#fff; font-size:10px; font-weight:700; letter-spacing:.05em; padding:2px 6px; }
 
-  /* Tier-3 238 (2 x 119: scene 55 + txt 64). Headlines at 13.5px, decks one line. */
-  .t3 { height:238px; flex:none; display:flex; flex-direction:column; border-bottom:2px solid #1a1a1a; }
+  /* Tier-3 264 (2 x 132: scene 63 + txt 69). Headlines at 13.5px, decks one line. */
+  .t3 { height:264px; flex:none; display:flex; flex-direction:column; border-bottom:2px solid #1a1a1a; }
   .t3row { flex:1; display:flex; }
   .t3row + .t3row { border-top:1px solid #d8d2c2; }
   .card3 { flex:1; background:#fffdf6; display:flex; flex-direction:column; overflow:hidden; }
   .card3 + .card3 { border-left:1px solid #d8d2c2; }
-  .card3 .scene { height:55px; flex:none; overflow:hidden; position:relative; }
-  .card3 .scene svg { display:block; width:100%; height:55px; }
+  .card3 .scene { height:63px; flex:none; overflow:hidden; position:relative; }
+  .card3 .scene svg { display:block; width:100%; height:63px; }
   .card3 .numdot { position:absolute; top:3px; left:3px; width:17px; height:17px; border-radius:50%; background:#b3271e; color:#fff; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; }
   .card3 .txt { flex:1; padding:2px 7px 2px; display:flex; flex-direction:column; }
   .card3 .kickrow { display:flex; justify-content:space-between; align-items:center; }
   .card3 h4 { font-family:"Noto Serif","Liberation Serif","DejaVu Serif",serif; font-size:13.5px; line-height:1.12; font-weight:900; margin:1px 0 2px; }
   .card3 .deck { font-size:10.5px; line-height:1.25; color:#444; }
 
-  /* Map 66 — viewBox 1024x66, no squash; continents and labels re-seated */
-  .mapband { height:66px; flex:none; background:#efe9d6; position:relative; border-bottom:2px solid #1a1a1a; }
-  .mapband svg { display:block; width:1024px; height:66px; }
+  /* Map 60 — viewBox 1024x66 squashed 9% (stylised map, imperceptible); labels re-seated */
+  .mapband { height:60px; flex:none; background:#efe9d6; position:relative; border-bottom:2px solid #1a1a1a; }
+  .mapband svg { display:block; width:1024px; height:60px; }
   .mapband .maptitle { position:absolute; bottom:3px; left:10px; font-size:10px; font-weight:700; letter-spacing:.14em; color:#0d2b45; }
   .mapband .mapnote { position:absolute; top:4px; right:10px; font-size:9px; letter-spacing:.1em; color:#5c5c5c; }
 
-  /* Briefs 110 — 10 rows/column at 9px/9px */
-  .briefs { height:110px; flex:none; background:#fffdf6; padding:2px 12px 2px; border-bottom:1px solid #1a1a1a; }
+  /* Briefs 97 — 3 cols x 9 rows at 9px/9px */
+  .briefs { height:97px; flex:none; background:#fffdf6; padding:2px 12px 2px; border-bottom:1px solid #1a1a1a; }
   .briefs h5 { font-size:10px; letter-spacing:.12em; font-weight:700; margin-bottom:1px; }
   .briefs h5 span { float:right; font-weight:400; color:#6b6257; letter-spacing:.05em; }
-  .briefcols { display:flex; gap:18px; }
+  .briefcols { display:flex; gap:12px; }
   .briefcols ul { flex:1; list-style:none; }
   .briefcols li { font-size:9px; line-height:9px; white-space:nowrap; overflow:hidden; }
   .briefcols li b { color:#b3271e; }
-  .briefcols li .s { color:#8a8378; font-size:9px; }
+  .briefcols li .s { color:#6b6257; font-size:9px; }
 
   /* Date check 24 */
-  .dc { height:24px; flex:none; display:flex; align-items:center; padding:2px 12px; background:#efe8d3; font-size:9px; line-height:1.2; color:#3a3a3a; }
+  .dc { height:24px; flex:none; display:flex; align-items:center; padding:1px 12px; background:#efe8d3; font-size:9px; line-height:1.15; color:#3a3a3a; }
   .dc b { color:#b3271e; letter-spacing:.06em; }
 
-  /* Footer 12 */
-  .foot { height:12px; flex:none; display:flex; align-items:center; justify-content:center; font-size:8px; letter-spacing:.03em; color:#6b6257; background:#f6f2e8; white-space:nowrap; }
+  /* Footer 10 */
+  .foot { height:10px; flex:none; display:flex; align-items:center; justify-content:center; font-size:8px; line-height:1; letter-spacing:.03em; color:#6b6257; background:#f6f2e8; white-space:nowrap; }
 </style>
 </head>
 <body>
@@ -111,18 +111,18 @@
   <header class="mast">
     <div class="top">
       <span class="eyebrow">THE WORLD IN ONE DAY</span>
-      <span class="meta">31 STORIES &middot; 6 CONTINENTS &middot; ALL TIMES UTC</span>
+      <span class="meta">38 STORIES &middot; 6 CONTINENTS &middot; ALL TIMES UTC</span>
     </div>
     <h1>SATURDAY 5 DECEMBER 2026</h1>
   </header>
 
-  <div class="dayline"><p>Gambia votes by <b>marble</b>, Ukraine&rsquo;s lights go out, and a <b>firing squad</b> waits at Fort Hood.</p></div>
+  <div class="dayline"><p>Gambia votes by <b>marble</b>, missiles hit Kyiv and Kaniv dam, and a <b>firing squad</b> waits at Fort Hood.</p></div>
 
   <div class="nums">
     <div class="lab">SATURDAY<br>IN NUMBERS</div>
     <div class="num"><span class="v">1.15M<sup>1</sup></span><span class="l">Gambia voters &middot; 7 on ballot</span></div>
     <div class="num"><span class="v">65 YRS<sup>2</sup></span><span class="l">Since last US military execution</span></div>
-    <div class="num"><span class="v">28th<sup>3</sup></span><span class="l">Zaporizhzhia plant blackout</span></div>
+    <div class="num"><span class="v">148<sup>3</sup></span><span class="l">Drones and missiles fired</span></div>
     <div class="num"><span class="v">6,750<sup>4</sup></span><span class="l">Doha Forum delegates &middot; 126 nations</span></div>
     <div class="num"><span class="v">6 DAYS<sup>5</sup></span><span class="l">SpiceJet flight halt, Dec 5&ndash;10</span></div>
     <div class="num"><span class="v">3RD NIGHT<sup>6</sup></span><span class="l">Riyadh missile downed</span></div>
@@ -302,16 +302,19 @@
             <path d="M150 144 L157 104 L164 144 M157 104 L146 90 M157 104 L168 90 M148 118 L166 118 M150 128 L164 128"/>
           </g>
           <path d="M146 90 q6 8 12 0 M164 90 q6 8 12 0" stroke="#5c6b7a" stroke-width="1.5" fill="none"/>
-          <!-- ground -->
-          <rect x="0" y="136" width="198" height="8" fill="#070f18"/>
+          <!-- Kaniv dam: concrete wall + water across the bottom, bolt strikes it -->
+          <rect x="0" y="118" width="198" height="18" fill="#4a5a6a"/>
+          <g stroke="#2e3a48" stroke-width="2"><path d="M24 118 v18 M62 118 v18 M100 118 v18 M138 118 v18 M176 118 v18"/></g>
+          <rect x="0" y="136" width="198" height="8" fill="#2e6b8a"/>
+          <path d="M0 140 q12-3 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" stroke="#7ab8d4" stroke-width="1.5" fill="none"/>
         </svg>
-        <div class="ctag">ALL-DAY CUTS</div>
+        <div class="ctag">4 KILLED</div>
       </div>
       <div class="txt">
         <div class="kickrow"><span class="kick">Ukraine &middot; War</span><span class="badge b-conf">Confirmed</span></div>
-        <h3>Ukraine&rsquo;s lights go out for a day &mdash; and its heat plant is gone</h3>
-        <p class="deck">Power cuts all day in most regions; 40,500 in Kherson lose heat as the plant is hit.</p>
-        <p class="why"><b>WHY IT MATTERS</b> &mdash; Russia proposed a Dec 5 ceasefire Kyiv has not accepted.</p>
+        <h3>Missiles hit Kyiv and Kaniv dam, killing four</h3>
+        <p class="deck">123 drones and 25 cruise missiles downed; ballistic missiles hit Kyiv and the Kaniv dam.</p>
+        <p class="why"><b>WHY IT MATTERS</b> &mdash; Zelenskiy: Ukraine lacks interceptors for the ballistic missiles.</p>
         <div class="foot"><span class="src">Reuters &middot; ISW &middot; Ukrenergo</span><span class="kick">3</span></div>
       </div>
     </section>
@@ -322,16 +325,16 @@
     <div class="t3row">
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#0a3d4a"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#083038"/>
             <circle cx="224" cy="11" r="10" fill="#f7d774"/>
             <!-- Doha towers, big dark blocks -->
             <g fill="#062a34"><rect x="8" y="16" width="20" height="39"/><rect x="30" y="10" width="22" height="45"/><rect x="54" y="4" width="20" height="51"/><rect x="76" y="16" width="24" height="39"/><rect x="164" y="10" width="20" height="45"/><rect x="186" y="18" width="22" height="37"/><rect x="210" y="14" width="20" height="41"/><rect x="100" y="20" width="10" height="35"/></g>
             <g fill="#041c22"><rect x="122" y="2" width="13" height="53"/><path d="M122 2 q6-7 13 0 z" fill="#041c22"/></g>
             <!-- BIG globe -->
-            <circle cx="140" cy="31" r="20" fill="#2e8ab0"/>
-            <ellipse cx="140" cy="31" rx="8" ry="20" fill="none" stroke="#cfe0ee" stroke-width="1.2"/>
-            <path d="M120 31 h40 M125 18 q15 10 30 0 M125 44 q15-10 30 0" stroke="#cfe0ee" stroke-width="1.2" fill="none"/>
+            <circle cx="140" cy="31" r="22" fill="#2e8ab0"/>
+            <ellipse cx="140" cy="31" rx="9" ry="22" fill="none" stroke="#cfe0ee" stroke-width="1.2"/>
+            <path d="M118 31 h44 M124 17 q16 11 32 0 M124 45 q16-11 32 0" stroke="#cfe0ee" stroke-width="1.2" fill="none"/>
             <!-- docked dhow -->
             <path d="M226 47 q12 4 24 0 l-3 -5 h-18 z" fill="#f6f2e8"/>
             <path d="M238 47 v-15" stroke="#f6f2e8" stroke-width="1.5"/>
@@ -349,9 +352,9 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
             <defs><linearGradient id="spice5" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#f2a93b"/><stop offset="1" stop-color="#e07b24"/>
+              <stop offset="0" stop-color="#eda12e"/><stop offset="1" stop-color="#d96f1c"/>
             </linearGradient></defs>
             <rect width="250" height="55" fill="url(#spice5)"/>
             <circle cx="28" cy="10" r="9" fill="#fff3c4"/>
@@ -369,7 +372,7 @@
             </g>
             <rect y="46" width="250" height="9" fill="#5c5c5c"/>
             <rect y="46" width="250" height="2" fill="#f6b40e"/>
-            <text x="246" y="13" font-size="10" font-weight="900" fill="#7a0d1a" text-anchor="end">GROUNDED</text>
+            <text x="246" y="13" font-size="10" font-weight="900" fill="#5c0a14" text-anchor="end">GROUNDED</text>
           </svg>
           <div class="numdot">5</div>
         </div>
@@ -381,7 +384,7 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
             <rect width="250" height="55" fill="#0b1622"/>
             <!-- Riyadh skyline -->
             <g fill="#1a2c40"><rect x="6" y="22" width="26" height="33"/><rect x="36" y="12" width="22" height="43"/><rect x="62" y="24" width="28" height="31"/><rect x="152" y="16" width="24" height="39"/><rect x="180" y="8" width="20" height="47"/><rect x="204" y="22" width="26" height="33"/></g>
@@ -389,10 +392,10 @@
             <!-- BIG Kingdom Centre tower -->
             <g><rect x="96" y="2" width="34" height="53" fill="#2e4a66"/><path d="M96 2 h34 l-9 14 h-16 z" fill="#2e4a66"/><ellipse cx="113" cy="18" rx="7" ry="10" fill="#0b1622"/></g>
             <!-- TWO big bursts -->
-            <polygon points="58,4 61,13 70,13 64,19 66,28 58,22 50,28 52,19 46,13 55,13" fill="#ffb347"/>
-            <circle cx="58" cy="15" r="13" fill="#ff7a1a" opacity=".45"/>
-            <polygon points="150,2 153,11 162,11 156,17 158,26 150,20 142,26 144,17 138,11 147,11" fill="#ffb347"/>
-            <circle cx="150" cy="13" r="12" fill="#ff7a1a" opacity=".5"/>
+            <polygon points="58,2 62,12 72,12 65,19 68,29 58,23 48,29 51,19 44,12 54,12" fill="#ffb347"/>
+            <circle cx="58" cy="15" r="15" fill="#ff7a1a" opacity=".45"/>
+            <polygon points="150,0 154,10 164,10 157,17 160,27 150,21 140,27 143,17 136,10 146,10" fill="#ffb347"/>
+            <circle cx="150" cy="13" r="14" fill="#ff7a1a" opacity=".5"/>
             <!-- missile arc -->
             <path d="M70 52 q38-32 80-36" stroke="#f7c948" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
             <text x="162" y="51" font-size="9" font-weight="700" fill="#f7c948">3RD NIGHT</text>
@@ -407,8 +410,8 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#e8dcc0"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#e2d3ae"/>
             <circle cx="224" cy="9" r="9" fill="#f7d774"/>
             <!-- BIG mountains -->
             <polygon points="0,55 46,18 92,55" fill="#b98a4a"/>
@@ -416,9 +419,9 @@
             <polygon points="152,55 206,20 250,55" fill="#b98a4a"/>
             <!-- BIG mine headframe -->
             <g stroke="#5c4a2e" stroke-width="3" fill="none">
-              <path d="M98 55 L107 14 L123 14 L132 55 M107 14 L123 14 M102 32 L128 32 M104 22 L126 22"/>
+              <path d="M96 55 L106 10 L124 10 L134 55 M106 10 L124 10 M100 30 L130 30 M102 20 L128 20"/>
             </g>
-            <circle cx="115" cy="9" r="6" fill="#5c4a2e"/>
+            <circle cx="115" cy="7" r="6" fill="#5c4a2e"/>
             <!-- helicopter, bigger -->
             <g fill="#3a3a3a"><rect x="186" y="10" width="32" height="9" rx="4"/><rect x="218" y="12" width="22" height="3"/><rect x="182" y="12" width="5" height="5"/><rect x="196" y="5" width="2" height="5"/><rect x="188" y="5" width="17" height="2"/></g>
             <rect y="50" width="250" height="5" fill="#8a6d3b"/>
@@ -441,8 +444,8 @@
     <div class="t3row">
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#74acdf"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#6ba2d6"/>
             <circle cx="28" cy="9" r="9" fill="#f7d774"/>
             <!-- sea + BIG waves -->
             <rect y="32" width="250" height="23" fill="#2e6b8a"/>
@@ -450,10 +453,10 @@
             <path d="M0 45 q14-6 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" stroke="#cfe0ee" stroke-width="2" fill="none"/>
             <!-- BIG toppled lighthouse, leaning hard -->
             <g transform="rotate(32 120 30)">
-              <rect x="108" y="0" width="24" height="34" fill="#f6f2e8"/>
-              <rect x="108" y="8" width="24" height="8" fill="#b3271e"/>
-              <rect x="108" y="24" width="24" height="8" fill="#b3271e"/>
-              <rect x="106" y="0" width="28" height="4" fill="#1a1a1a"/>
+              <rect x="106" y="0" width="28" height="36" fill="#f6f2e8"/>
+              <rect x="106" y="9" width="28" height="9" fill="#b3271e"/>
+              <rect x="106" y="26" width="28" height="9" fill="#b3271e"/>
+              <rect x="104" y="0" width="32" height="4" fill="#1a1a1a"/>
             </g>
             <!-- debris + wind lines -->
             <g fill="#5c4a2e"><rect x="172" y="36" width="15" height="4" transform="rotate(18 179 38)"/><rect x="208" y="40" width="13" height="4" transform="rotate(-12 214 42)"/></g>
@@ -473,8 +476,8 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#f2d8a0"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#eecf8e"/>
             <polygon points="0,55 58,14 116,55" fill="#7a5c2e"/>
             <polygon points="92,55 154,6 216,55" fill="#8a6d3b"/>
             <polygon points="192,55 242,18 250,55" fill="#7a5c2e"/>
@@ -483,10 +486,10 @@
             <rect x="0" y="44" width="250" height="2" fill="#f6b40e"/>
             <!-- BIG bus -->
             <g>
-              <rect x="20" y="12" width="92" height="26" fill="#f6f2e8"/>
-              <rect x="20" y="12" width="92" height="7" fill="#3b6ea5"/>
-              <g fill="#74acdf"><rect x="26" y="21" width="11" height="8"/><rect x="42" y="21" width="11" height="8"/><rect x="58" y="21" width="11" height="8"/><rect x="74" y="21" width="11" height="8"/><rect x="90" y="21" width="11" height="8"/></g>
-              <circle cx="36" cy="39" r="5" fill="#1a1a1a"/><circle cx="98" cy="39" r="5" fill="#1a1a1a"/>
+              <rect x="16" y="10" width="100" height="28" fill="#f6f2e8"/>
+              <rect x="16" y="10" width="100" height="7" fill="#3b6ea5"/>
+              <g fill="#74acdf"><rect x="22" y="20" width="12" height="9"/><rect x="39" y="20" width="12" height="9"/><rect x="56" y="20" width="12" height="9"/><rect x="73" y="20" width="12" height="9"/><rect x="90" y="20" width="12" height="9"/></g>
+              <circle cx="34" cy="39" r="5" fill="#1a1a1a"/><circle cx="100" cy="39" r="5" fill="#1a1a1a"/>
             </g>
             <!-- roadblock: barrier + tyres -->
             <g>
@@ -499,7 +502,7 @@
             <!-- flags -->
             <rect x="10" y="4" width="2" height="18" fill="#1a1a1a"/>
             <rect x="12" y="4" width="12" height="8" fill="#b3271e"/>
-            <text x="122" y="12" font-size="9" font-weight="700" fill="#5c4a2e">DAY 6</text>
+            <text x="122" y="12" font-size="9" font-weight="700" fill="#3a2a1a">DAY 6</text>
           </svg>
           <div class="numdot">9</div>
         </div>
@@ -511,12 +514,12 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#e8a87c"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#df9768"/>
             <circle cx="224" cy="9" r="9" fill="#f7d774"/>
             <!-- BIG Circus Maximus arches, fill the width -->
-            <g fill="#b98a4a"><rect x="12" y="14" width="168" height="41"/><rect x="12" y="14" width="168" height="5" fill="#a67c3f"/></g>
-            <g fill="#3a2a1a"><path d="M28 55 v-20 a10 10 0 0 1 20 0 v20z"/><path d="M64 55 v-20 a10 10 0 0 1 20 0 v20z"/><path d="M100 55 v-20 a10 10 0 0 1 20 0 v20z"/><path d="M136 55 v-20 a10 10 0 0 1 20 0 v20z"/></g>
+            <g fill="#b98a4a"><rect x="10" y="10" width="172" height="45"/><rect x="10" y="10" width="172" height="5" fill="#a67c3f"/></g>
+            <g fill="#3a2a1a"><path d="M28 55 v-24 a10 10 0 0 1 20 0 v24z"/><path d="M64 55 v-24 a10 10 0 0 1 20 0 v24z"/><path d="M100 55 v-24 a10 10 0 0 1 20 0 v24z"/><path d="M136 55 v-24 a10 10 0 0 1 20 0 v24z"/></g>
             <!-- stage + podium -->
             <g><rect x="192" y="30" width="50" height="25" fill="#f6f2e8"/><rect x="202" y="19" width="30" height="11" fill="#0d2b45"/></g>
             <!-- stage light beams -->
@@ -529,7 +532,7 @@
             <rect x="8" y="2" width="4" height="10" fill="#009246"/><rect x="12" y="2" width="4" height="10" fill="#fff"/><rect x="16" y="2" width="4" height="10" fill="#ce2b37"/>
             <rect x="234" y="2" width="2" height="30" fill="#1a1a1a"/>
             <rect x="236" y="2" width="5" height="10" fill="#009246"/><rect x="241" y="2" width="5" height="10" fill="#fff"/><rect x="246" y="2" width="5" height="10" fill="#ce2b37"/>
-            <text x="188" y="13" font-size="9" font-weight="700" fill="#5c3a1a">18:00 CET</text>
+            <text x="188" y="13" font-size="9" font-weight="700" fill="#3a2a1a">18:00 CET</text>
           </svg>
           <div class="numdot">10</div>
         </div>
@@ -541,8 +544,8 @@
       </section>
       <section class="card3">
         <div class="scene">
-          <svg viewBox="0 0 250 55" preserveAspectRatio="xMidYMid slice">
-            <rect width="250" height="55" fill="#5d9b4a"/>
+          <svg viewBox="0 0 250 55" preserveAspectRatio="none">
+            <rect width="250" height="55" fill="#548c42"/>
             <rect y="38" width="250" height="17" fill="#4a7d3a"/>
             <g stroke="#fff" stroke-width="1" opacity=".7"><path d="M0 44 h250 M125 38 v17"/></g>
             <!-- goal, bigger -->
@@ -551,7 +554,7 @@
               <path d="M170 8 h72 M170 18 h72 M170 28 h72 M184 8 v30 M198 8 v30 M212 8 v30 M226 8 v30" stroke="#fff" stroke-width="1" opacity=".8"/>
             </g>
             <!-- BIG soccer ball -->
-            <g><circle cx="56" cy="31" r="17" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><polygon points="56,21 66,27 63,38 49,38 46,27" fill="#1a1a1a"/><path d="M56 21 v-6 M66 27 l7-3 M63 38 l5 6 M49 38 l-5 6 M46 27 l-7-3" stroke="#1a1a1a" stroke-width="1.2"/></g>
+            <g><circle cx="56" cy="31" r="19" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><polygon points="56,20 67,27 64,39 48,39 45,27" fill="#1a1a1a"/><path d="M56 20 v-7 M67 27 l8-3 M64 39 l5 6 M48 39 l-5 6 M45 27 l-8-3" stroke="#1a1a1a" stroke-width="1.2"/></g>
             <!-- second ball + players -->
             <g><circle cx="152" cy="38" r="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.2"/><polygon points="152,32 158,36 156,43 148,43 146,36" fill="#1a1a1a"/></g>
             <g fill="#1a1a1a"><circle cx="84" cy="24" r="4"/><path d="M81 28 l-2 8 l2 1 l2-6 l2 4 l1-1 l-2-4 z"/><circle cx="140" cy="24" r="4"/><path d="M137 28 l-2 8 l2 1 l2-6 l2 4 l1-1 l-2-4 z"/></g>
@@ -559,6 +562,7 @@
             <g fill="#fff" opacity=".7"><circle cx="90" cy="4" r="1.5"/><circle cx="98" cy="4" r="1.5"/><circle cx="106" cy="4" r="1.5"/><circle cx="114" cy="4" r="1.5"/><circle cx="122" cy="4" r="1.5"/><circle cx="130" cy="4" r="1.5"/><circle cx="138" cy="4" r="1.5"/><circle cx="146" cy="4" r="1.5"/><circle cx="154" cy="4" r="1.5"/><circle cx="162" cy="4" r="1.5"/></g>
             <!-- floodlight -->
             <g><rect x="18" y="8" width="3" height="30" fill="#3a3a3a"/><rect x="8" y="4" width="24" height="6" fill="#3a3a3a"/><circle cx="12" cy="7" r="2" fill="#fff3c4"/><circle cx="20" cy="7" r="2" fill="#fff3c4"/><circle cx="28" cy="7" r="2" fill="#fff3c4"/></g>
+            <rect x="84" y="6" width="92" height="14" fill="#0d2b45"/>
             <text x="90" y="15" font-size="9" font-weight="900" fill="#fff">8 TIES &middot; 7 PLACES</text>
           </svg>
           <div class="numdot">11</div>
@@ -572,7 +576,7 @@
     </div>
   </div>
 
-  <!-- MAP BAND 66 — viewBox 1024x66, continents re-seated, pins r 9 -->
+  <!-- MAP BAND 60 — viewBox 1024x66 squashed to 60, labels re-seated, pins r 9 -->
   <div class="mapband">
     <svg viewBox="0 0 1024 66" preserveAspectRatio="none">
       <rect width="1024" height="66" fill="#efe9d6"/>
@@ -595,15 +599,17 @@
       <polygon points="840,43 865,41 875,46 852,49" fill="#6f9e50"/>
       <!-- Australia -->
       <polygon points="830,51 885,48 908,53 895,60 850,61 832,57" fill="#6f9e50"/>
-      <!-- region counts ON their continents (6 continents, sum 31) -->
+      <!-- region counts ON their continents (6 continents, sum 38) -->
       <g font-weight="900" fill="#0d2b45" text-anchor="middle">
-        <text x="100" y="38" font-size="11">N. AMERICA 5</text>
-        <text x="285" y="65" font-size="10">S. AMERICA 3</text>
-        <text x="500" y="13" font-size="9">EUROPE 4</text>
-        <text x="535" y="44" font-size="11">AFRICA 4</text>
-        <text x="740" y="17" font-size="11">ASIA 11</text>
-        <text x="868" y="56" font-size="10">OCEANIA 4</text>
+        <text x="100" y="38" font-size="11">N. AMERICA 6</text>
+        <text x="285" y="62" font-size="10">S. AMERICA 3</text>
+        <text x="350" y="12" font-size="9">EUROPE 4</text>
+        <text x="535" y="44" font-size="11">AFRICA 5</text>
+        <text x="740" y="17" font-size="11">ASIA 15</text>
+        <text x="960" y="56" font-size="10">OCEANIA 5</text>
       </g>
+      <!-- leader line: EUROPE label in the Atlantic gap points to the pin cluster -->
+      <path d="M372 11 L458 9" stroke="#0d2b45" stroke-width="1"/>
       <!-- pins: 1 Gambia (482,43) 2 Fort Hood (150,35) 3 Kyiv (535,10) 4 Doha (616,31) 5 Delhi (652,38) 6 Riyadh (588,40) 7 Reko Diq (635,28) 8 KZN (548,58) 9 Bolivia (278,45) 10 Rome (495,29) 11 London (462,8) -->
       <g font-size="9" font-weight="700" fill="#fff" text-anchor="middle">
         <circle cx="482" cy="43" r="9" fill="#b3271e" stroke="#fff" stroke-width="1.5"/><text x="482" y="46">1</text>
@@ -623,38 +629,47 @@
     <div class="mapnote">PINS MATCH STORIES 1&ndash;11</div>
   </div>
 
-  <!-- BRIEFS 12-31 -->
+  <!-- BRIEFS 12-38 -->
   <div class="briefs">
-    <h5>AND ALSO &mdash; STORIES 12&ndash;31 <span>20 MORE BRIEFS</span></h5>
+    <h5>AND ALSO &mdash; STORIES 12&ndash;38 <span>27 MORE BRIEFS</span></h5>
     <div class="briefcols">
       <ul>
-        <li><b>12 S. AMERICA</b> &mdash; Coromoto pilgrimage draws Gonz&aacute;lez &amp; Machado to Guanare. <span class="s">AP</span></li>
-        <li><b>13 OCEANIA</b> &mdash; Sydney cools to the high 20s after Friday&rsquo;s 40&deg;C peak. <span class="s">BOM</span></li>
-        <li><b>14 EUROPE</b> &mdash; Chelsea host Liverpool in the 12:30 GMT kickoff. <span class="s">BBC</span></li>
-        <li><b>15 N. AMERICA</b> &mdash; SpaceX targets a Falcon 9 NROL-132 launch from Vandenberg. <span class="s">SPACEX</span></li>
-        <li><b>16 N. AMERICA</b> &mdash; NBA Cup quarterfinals: Grizzlies meet the Blazers. <span class="s">NBA</span></li>
-        <li><b>17 N. AMERICA</b> &mdash; Title Saturday: Georgia&ndash;Texas for the SEC, Indiana&ndash;UCLA for the Big Ten. <span class="s">ESPN</span></li>
-        <li><b>18 OCEANIA</b> &mdash; FENZ warns of fire risk as New Zealand&rsquo;s east hits 32&deg;C. <span class="s">FENZ</span></li>
+        <li><b>12 S. AMERICA</b> &mdash; Coromoto pilgrimage draws Gonz&aacute;lez &amp; Machado. <span class="s">AP</span></li>
+        <li><b>13 OCEANIA</b> &mdash; Sydney cools to the high 20s after Friday&rsquo;s 40&deg;C. <span class="s">BOM</span></li>
+        <li><b>14 EUROPE</b> &mdash; Chelsea beat Liverpool 3&ndash;0 at Stamford Bridge. <span class="s">BBC</span></li>
+        <li><b>15 N. AMERICA</b> &mdash; SpaceX targets a Falcon 9 NROL-132 launch. <span class="s">SPACEX</span></li>
+        <li><b>16 N. AMERICA</b> &mdash; NBA Cup quarterfinals: Grizzlies meet Blazers. <span class="s">NBA</span></li>
+        <li><b>17 N. AMERICA</b> &mdash; Title Saturday: Georgia&ndash;Texas, Indiana&ndash;UCLA. <span class="s">ESPN</span></li>
+        <li><b>18 OCEANIA</b> &mdash; FENZ warns of fire risk as NZ east hits 32&deg;C. <span class="s">FENZ</span></li>
         <li><b>19 AFRICA</b> &mdash; Somalia&rsquo;s president flies to the Doha Forum. <span class="s">REUTERS</span></li>
-        <li><b>28 ASIA</b> &mdash; Abu Dhabi F1 qualifying under lights; pole fight at 14:00 GMT. <span class="s">F1</span></li>
-        <li><b>29 ASIA</b> &mdash; Thailand marks National Day, honouring late King Bhumibol. <span class="s">OFFICIAL</span></li>
+        <li><b>20 S. AMERICA</b> &mdash; Mercosur summit opens in Montevideo. <span class="s">REUTERS</span></li>
       </ul>
       <ul>
-        <li><b>20 S. AMERICA</b> &mdash; Mercosur summit opens in Montevideo; Milei takes the chair. <span class="s">REUTERS</span></li>
-        <li><b>21 OCEANIA</b> &mdash; WBBL final tonight under lights. <span class="s">CA</span></li>
+        <li><b>21 OCEANIA</b> &mdash; Sixers win the WBBL final by one wicket. <span class="s">CA</span></li>
         <li><b>22 ASIA</b> &mdash; Tokyo Grand Slam opens two days of judo. <span class="s">IJF</span></li>
-        <li><b>23 ASIA</b> &mdash; Modi and Shah lead the police chiefs&rsquo; summit at Tirupati. <span class="s">PTI</span></li>
-        <li><b>24 N. AMERICA</b> &mdash; Jamaica face Canada in the Houston final; US&ndash;Mexico for third. <span class="s">CONCACAF</span></li>
-        <li><b>25 AFRICA</b> &mdash; Orlando Pirates host RS Berkane in the CAF Champions League. <span class="s">CAF</span></li>
-        <li><b>26 ASIA</b> &mdash; Greek PM Mitsotakis opens his Gulf tour in Abu Dhabi. <span class="s">REUTERS</span></li>
-        <li><b>27 OCEANIA</b> &mdash; Deep M6.4 quake south of Fiji, 575 km down; no damage expected. <span class="s">USGS</span></li>
-        <li><b>30 ASIA</b> &mdash; Hanukkah&rsquo;s second night: two candles lit at sundown. <span class="s">CALENDAR</span></li>
-        <li><b>31 ASIA</b> &mdash; Narang takes charge as IOA chief as elections formalise his win. <span class="s">PTI</span></li>
+        <li><b>23 ASIA</b> &mdash; Modi and Shah lead police chiefs&rsquo; summit at Tirupati. <span class="s">PTI</span></li>
+        <li><b>24 N. AMERICA</b> &mdash; Jamaica face Canada in the Houston final. <span class="s">CONCACAF</span></li>
+        <li><b>25 AFRICA</b> &mdash; Orlando Pirates host RS Berkane in the CAF CL. <span class="s">CAF</span></li>
+        <li><b>26 ASIA</b> &mdash; Greek PM Mitsotakis opens Gulf tour in Abu Dhabi. <span class="s">REUTERS</span></li>
+        <li><b>27 OCEANIA</b> &mdash; Deep M6.4 quake south of Fiji, 575 km down. <span class="s">USGS</span></li>
+        <li><b>28 ASIA</b> &mdash; Verstappen takes Abu Dhabi pole, 1:22.207. <span class="s">F1</span></li>
+        <li><b>29 ASIA</b> &mdash; Thailand marks National Day, honouring Bhumibol. <span class="s">OFFICIAL</span></li>
+      </ul>
+      <ul>
+        <li><b>30 ASIA</b> &mdash; Hanukkah&rsquo;s second night: two candles at sundown. <span class="s">CALENDAR</span></li>
+        <li><b>31 ASIA</b> &mdash; Narang takes charge as IOA chief. <span class="s">PTI</span></li>
+        <li><b>32 N. AMERICA</b> &mdash; Bitcoin crashes below $42,000, down 20%. <span class="s">BLOOMBERG</span></li>
+        <li><b>33 ASIA</b> &mdash; Storms flood 12 tent camps in Gaza; 4,000+ hit. <span class="s">AL JAZEERA</span></li>
+        <li><b>34 AFRICA</b> &mdash; 30+ killed, 1,000+ homes burnt in Plateau raids. <span class="s">REUTERS</span></li>
+        <li><b>35 ASIA</b> &mdash; Indian tanker hit off Fujairah; 33 crew safe. <span class="s">REUTERS</span></li>
+        <li><b>36 ASIA</b> &mdash; Rare winter downpour hits Korea; 120mm+ of rain. <span class="s">YTN</span></li>
+        <li><b>37 OCEANIA</b> &mdash; M6.1 quake strikes the East Pacific Rise. <span class="s">USGS</span></li>
+        <li><b>38 ASIA</b> &mdash; Lavrov rules out Ukraine ever joining NATO, at Doha. <span class="s">REUTERS</span></li>
       </ul>
     </div>
   </div>
 
-  <div class="dc"><p><b>DATE CHECK</b> &mdash; NOT 5 DECEMBER, SO LEFT OUT: Papua 62 (4 Dec) &middot; US jobs &minus;6,000 (4 Dec) &middot; Bolton (4 Dec) &middot; Kim home (4 Dec) &middot; chess G9 (4 Dec) &middot; F-16 Hormuz crash (4 Dec) &middot; King Charles AI principles (4 Dec) &middot; Sarov blast (4 Dec) &middot; Mauritania boat (1&ndash;2 Dec) &middot; Cuba plane (4 Dec). One day only: Saturday 5 December 2026, or first reported on it.</p></div>
+  <div class="dc"><p><b>DATE CHECK</b> &mdash; NOT 5 DECEMBER, SO LEFT OUT: Papua 62 (4 Dec) &middot; US jobs &minus;6,000 (4 Dec) &middot; Bolton (4 Dec) &middot; Kim home (4 Dec) &middot; chess G9 (4 Dec) &middot; F-16 Hormuz crash (4 Dec) &middot; King Charles AI principles (4 Dec) &middot; Sarov blast (4 Dec) &middot; Fujian tunnel fire 26 (4 Dec) &middot; Tunisia boat 23 (4 Dec). One day only: Saturday 5 December 2026, or first reported on it.</p></div>
 
   <footer class="foot">SATURDAY 5 DECEMBER 2026 &middot; Sources noted on lead cards and briefs &middot; Scenes are editorial illustrations, not photographs &middot; CONFIRMED = 2+ outlets &middot; OFFICIAL = official source &middot; TODAY = scheduled 5 Dec</footer>
 
