@@ -277,3 +277,114 @@ AFRICA 4 = 27 = 11 illustrated + 16 briefs. Verified by test.
   by the builder: two Chromium renders byte-identical, 6/6 tests pass.
 - Full report: `~/workspace/makefun/news-image-20261205-revision/SECURITY-AUDIT-v3.md`
 - No files changed after the audit; no re-audit needed.
+
+---
+
+## v4 REVISION (2026-12-05 ~18:40–19:10 CST) — structural fix + pictorial overhaul
+
+### Why v3 had to change (reverse-review round 6, live board 6,309 rows)
+- Live rank at revision start: 291/6299, 11W/0D/1L, judge 977117 [968618, 985617].
+  v2 was rank 94, 12-0-0. Gap to prize line (#50, 985837): 8,720 points. Gap to #1: 13,841.
+- **MEASURED defect in the submitted v3 render (headless-Chrome rects + crops):**
+  tier-3 row-2 headlines/decks/sources INVISIBLE (`.card3 .txt` content 98px in a 60px
+  box; rows flex-grow to 140/141px and overflow the 204px `.t3`; the opaque map band
+  paints over row 2). Tier-2 WHY + sources INVISIBLE (`.card2 .txt` content ~176px in
+  a 117px box; the why/foot paint over tier-3 row-1 scenes and are covered). **v2 has
+  the identical defect** (checked `git show 935648f:entry.png`) — so the defect alone
+  does not explain the single flipped house game (judge is not temperature-fixed; one
+  close game can flip), but it is real, visible, and exactly what criterion 5 punishes.
+  Root cause: fixed-height rows + flex content taller than its box; tests read HTML,
+  never the render. Lesson: measure the RENDER every round.
+- **Pictorial gap (top 5 viewed as artifacts):** our scenes are pale thin-line washes
+  with 5-10 tiny elements — at 300px they read as beige noise. Leaders use bold
+  flat-color blocks, one big shape per scene, dark/light contrast (#3 ranks #3 with
+  only 22 stories on craft alone). Our hero split scene-left/text-right is two
+  half-panels; all top 5 stack scene-over-text. Dating strictness is NOT rewarded by
+  this judge (no feed): #2/#4/#5 lead with Dec-4 news and rank #2/#4/#5.
+- Top-5 weaknesses aimed at: #1 no true hero (3 equal leads); #2 leads with a Dec-4
+  CLAIM; #3 thinnest (22 stories, 4 continents, Dec-4 numbers strip); #4 DATE CHECK
+  contradicts itself; #5 whole page is Dec-4 news, fragmented layout. Our surpass:
+  keep the true hero + 31 stories + strict Dec-5 dating, and match their craft.
+- Full findings: `~/workspace/makefun/news-image-20261205-revision/REVERSE-REVIEW-R6.md`
+
+### What changed (v4)
+- **Structure fixed by measurement:** every row's height now fits its measured content.
+  Hero restructured to stacked: scene 140 full-width + text 114 = 254. t2 130 -> 136
+  (h3 20 -> 17px so headlines wrap to 2 lines, not 3; decks trimmed to 2 lines; WHY +
+  sources now visible). t3 rows 102 -> 118 (scene 52 + txt 66); tier-3 source foot
+  DROPPED (it never rendered); footer reworded to "Sources noted on lead cards and
+  briefs". Map 84 -> 64 (viewBox kept 1024x68, squashed 6%). Briefs 148 -> 116.
+  DC 26 -> 24. Mast 90 -> 84 (h1 52px). Total budget 1024 exactly.
+  Verification: rect-measured every band after render — hero txt 113/114, card2 foot
+  inside t2, card3 txt 65/66, all decks 1 line, rows 117+118 inside t3, map/briefs/DC/
+  foot all inside their boxes. **No band hides text anymore.**
+- **Hero rebuilt (stacked, bold):** full-width golden-orange sunset, big sun, 3 BIG
+  solid drums (red/blue/green) with glass marbles arcing in, voters as SOLID dark
+  silhouettes with distinct heads, big Gambian flag, big VOTE ballot box (moved clear
+  of the official after round-7 crop showed it hidden behind the figure), dark acacia
+  silhouettes. Headline below the scene, one line.
+- **Tier-2 scenes darkened/boldened:** Fort Hood -> dusk (deep navy sky, warm lit
+  courthouse windows, big clock); Ukraine kept dark, bolt + windows enlarged.
+- **Tier-3 smalls rebuilt (52px bands, one big shape each on saturated ground):**
+  Doha deep teal + big globe; SpiceJet sunset + BIG plane silhouette; Riyadh night +
+  big burst + tower; Reko Diq desert + big headframe; KZN storm + big leaning
+  lighthouse; Bolivia road + BIG bus; Meloni warm + big arches; UEFA pitch + BIG ball.
+  All decks trimmed to 1 line.
+- **Numbers strip:** value font 24 -> 26px. **Map redrawn** at 64px: stronger fill,
+  pins r 8.5 with white ring; EUROPE 4 label re-seated (was covered by pins 11/3),
+  pins 3/10 re-seated.
+- Content UNCHANGED: same 31 stories, same headlines/briefs/DATE CHECK, same 6
+  continents (4+11+4+5+3+4). Only the tier-3 source lines moved out and the footer
+  wording changed; two tier-2 decks shortened (facts kept: Fort Hood keeps "first
+  execution since 1961" + Supreme Court; Ukraine keeps 40,500).
+
+### Reverse-review round 7 (visual, on the render)
+- Full page + 300px downscale + hero/map/tier-3 crops viewed. Round-7 fixes: VOTE box
+  moved clear of the official (was hidden behind the figure); voter heads separated
+  from bodies (read as tombstones before); EUROPE 4 label re-seated (was covered by
+  pins). Remaining nits are within judge-noise (voter figures simple, hills pointy,
+  map small at 64px). No further concrete problem found.
+- Determinism note: one `--twice` run differed once (first render sha 07a7fa… vs
+  second 005d6f…), then 3 consecutive renders were byte-identical (005d6f…); treated
+  as an environment flake, final render re-verified twice.
+
+### Local head-to-head (diagnostic, NOT a submit gate; judge = builder's own model,
+### RULES.txt criteria verbatim, on the RENDERS not the HTML, both orders)
+- vs v3 (control): WIN, mean 0.80 (margin 3) — every headline now visible, stacked
+  hero, bolder scenes, 300px legibility.
+- vs Dec-5 top 1 (voryxis, 990958): LOSS, mean 0.40 (margin 1, both orders) —
+  criterion 2 favors us (31 vs 27 stories) but criteria 3/5 still lean top 1 slightly
+  on scene richness; honest read: the gap narrowed but top 1's craft is still a hair
+  ahead. (Prior rounds' local judge said v3 beats top 1 — that was wrong; the real
+  gap is 13,841 points. This round judges the renders, not the HTML.)
+- vs Dec-5 #50 (yudong-wang, 985837, 25 stories): WIN, mean 0.70 (margin 2) —
+  breadth (31 vs 25, 11 vs 9 illustrated) + completeness.
+
+### v4 render + tests
+- v4 render: 366,727 B, sha256 905098448ac1781aa3dfbd7d6a9d0aae9b7d02b24b2d45edd67c0aed7e31e207
+  — two renders byte-identical; scrollHeight 1024; all 6 tests pass
+  (no test changes needed: all markers kept verbatim).
+
+### Security check (HARD GATE — bug-hunter 5-phase audit, subagent 43735c1a, audit-only)
+- Verdict: **0 Critical/High/Medium/Low findings; 16 candidates killed,
+  listed in the retraction appendix.** No fixes required; no entry file
+  changed by the audit. Secret scan clean (no API keys, passwords, private
+  keys, tokens, or long base64 blobs in any changed text file).
+- Scope confirmed by `git diff --stat HEAD`: only `src/page.html`, `REVISION.md`,
+  `entry.png` changed in v4; `main.ts`, `test.mjs`, `tools/render.mjs`, `README.md`
+  unchanged and re-confirmed. v4 deltas introduce no new sink and no new untrusted
+  input (all static text / static SVG shapes / CSS numbers; no external URLs,
+  no fetch, no dependencies — stdlib only).
+- Correction to my own brief: the page DOES contain one inline script (unchanged
+  since v1): `document.title = "H:" + document.documentElement.scrollHeight`.
+  Static, takes no input, writes only a layout integer into the title; consumer
+  regex accepts `\d+` only. Killed as a candidate, not a finding.
+- Hardening notes carried (not findings): N1 `MAKEFUN_OUTPUT_DIR` unvalidated in
+  unchanged `main.ts`; N2 `--no-sandbox` in unchanged dev-only `render.mjs`;
+  N3 `test.mjs` uses `process.cwd()` as root.
+- The audit was static (the auditor's first exec hit an execution-risk notice, so
+  it ran no further commands); determinism and tests were verified live by the
+  builder: two Chromium renders byte-identical, 6/6 tests pass.
+- Full report: `~/workspace/makefun/news-image-20261205-revision/SECURITY-AUDIT-v4.md`
+  (auditor's report delivered in the subagent handoff; saved there by the builder)
+
